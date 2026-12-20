@@ -28,6 +28,9 @@ int main(int argc, char **argv)
 			case '?':
 				printf("Unknown key!\n");
 				return 0;
+			case ':':
+				printf("Try entering -h.\n");
+				return 0;
 		}
 	}
 	if(f_flag)
