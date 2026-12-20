@@ -5,6 +5,10 @@
 
 int main(int argc, char **argv)
 {
+	if(argc == 1)
+	{
+		printf("Try entering -h.\n");
+	}
 	int opt, f_flag = 0, m_flag = 0, month;
 	char *filename = NULL;
 	while((opt = getopt(argc, argv, "hm:f:")) != -1)
@@ -27,9 +31,6 @@ int main(int argc, char **argv)
 				break;
 			case '?':
 				printf("Unknown key!\n");
-				return 0;
-			case ':':
-				printf("Try entering -h.\n");
 				return 0;
 		}
 	}
